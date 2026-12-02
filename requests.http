@@ -1,0 +1,47 @@
+# пример GET-запроса
+GET http://127.0.0.1:8000/owners/
+
+###
+
+GET http://127.0.0.1:8000/cats/
+
+###
+
+GET http://127.0.0.1:8000/cats/1/
+
+###
+
+POST http://127.0.0.1:8000/cats/
+Content-Type: application/json
+
+  {
+    "name": "Фрося",
+    "color": "red-white",
+    "birth_year": 2022,
+    "owner": 1
+  }
+
+###
+
+POST http://127.0.0.1:8000/owners/
+Content-Type: application/json
+
+{
+    "first_name": "Olga",
+    "last_name": "Zamyatina"
+}
+
+###
+POST http://127.0.0.1:8000/cats/
+Content-Type: application/json
+
+{
+    "name": "Барсик",
+    "color": "White",
+    "birth_year": 2017,
+    "owner": 1,
+    "achievements": [
+        {"name": "поймал мышку"},
+        {"name": "разбил вазу"}
+    ]
+}

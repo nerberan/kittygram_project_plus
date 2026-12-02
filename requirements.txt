@@ -3,3 +3,4 @@ Django==5.2.12
 djangorestframework==3.17.1
 pytz==2024.2
 sqlparse==0.5.2
+webcolors==25.10.0
